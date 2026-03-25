@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sree Vatsav | Portfolio</title>
+
+<style>
+:root {
+  --bg: #f5f9ff;
+  --card: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --accent: #3b82f6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  background: rgba(255,255,255,0.9);
+}
+
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: var(--muted);
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 70px 20px;
+}
+
+.hero h2 {
+  font-size: 40px;
+}
+
+.hero p {
+  margin-top: 15px;
+  color: var(--muted);
+}
+
+.links a {
+  margin-right: 15px;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+h3 {
+  margin-bottom: 20px;
+}
+
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  margin: 5px 0;
+  color: var(--muted);
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  border-top: 1px solid #e5e7eb;
+  color: var(--muted);
+}
+/* Improve readability */
+#about p {
+  margin-bottom: 12px;
+  line-height: 1.7;
+}
+
+/* Add spacing between bold sections */
+#about strong {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/* More space between sections */
+section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 50px 20px;
+}
+
+/* Improve hero spacing */
+.hero {
+  margin-bottom: 10px;
+}
+
+/* Limit width for better readability */
+#about {
+  max-width: 800px;
+}
+section + section {
+  margin-top: -10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>Sree Vatsav</h2>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#resume">Resume</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Software Developer & AI Enthusiast</h2>
+  <p>
+    Computer Science student at Malla Reddy University focused on building scalable software systems and intelligent applications.
+  </p>
+
+  <div class="links">
+    <a href="https://github.com/Sreevatsavv">GitHub</a>
+    <a href="https://www.linkedin.com/in/sree-vatsav/">LinkedIn</a>
+    <a href="Resume.pdf">Resume</a>
+  </div>
+</section>
+
+<section id="about">
+  <h3>About Me</h3>
+
+  <p>
+    I am a second-year Computer Science Engineering student with a CGPA of 8.4.
+    My interests lie in software development, artificial intelligence, and system design.
+  </p>
+
+  <p><strong>Career Goal</strong><br>
+  To become a Software Developer or AI/ML Engineer building scalable real-world systems.</p>
+
+  <p><strong>Interests</strong><br>
+  Web Development, AI/ML, Game Development, Computer Vision</p>
+
+  <p><strong>Key Skills</strong><br>
+  Python, C++, Java, Django</p>
+
+  <p><strong>Relevant Coursework</strong><br>
+  Data Structures, Operating Systems, DBMS</p>
+</section>
+
+<section id="projects">
+  <h3>Projects</h3>
+
+  <div class="card">
+    <h4>Widget Arcade</h4>
+    <p><strong>Objective:</strong> Build an Android widget-based gaming app.</p>
+    <p><strong>Tech:</strong> Kotlin</p>
+    <p><strong>Role:</strong> Designed and developed the application with optimized performance.</p>
+  </div>
+
+  <div class="card">
+    <h4>Online Music Instrument Store</h4>
+    <p><strong>Objective:</strong> Create a full-stack e-commerce website.</p>
+    <p><strong>Tech:</strong> Django, MySQL, HTML, CSS, JavaScript</p>
+    <p><strong>Role:</strong> Developed frontend and backend including authentication and cart system.</p>
+  </div>
+
+  <div class="card">
+    <h4>Motion Detection Fighting Game</h4>
+    <p><strong>Objective:</strong> Build a gesture-controlled game.</p>
+    <p><strong>Tech:</strong> Python, OpenCV, MediaPipe</p>
+    <p><strong>Role:</strong> Implemented gesture recognition and game logic.</p>
+  </div>
+
+  <div class="card">
+    <h4>Mini Photoshop Application</h4>
+    <p><strong>Objective:</strong> Create an image editing tool.</p>
+    <p><strong>Tech:</strong> Python (Tkinter)</p>
+    <p><strong>Role:</strong> Built GUI and implemented drawing and editing features.</p>
+  </div>
+
+</section>
+
+<section id="skills">
+  <h3>Skills</h3>
+
+  <div class="grid">
+    <div class="card">
+      <h4>Languages</h4>
+      <ul>
+        <li>C, C++, Python</li>
+        <li>Java, Kotlin</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h4>Web Technologies</h4>
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Django</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h4>Tools</h4>
+      <ul>
+        <li>Git, MySQL</li>
+        <li>Linux, VS Code</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="resume">
+  <h3>Resume</h3>
+  <p>You can view or download my resume below:</p>
+  <a href="Resume.pdf" target="_blank">Download Resume</a>
+</section>
+
+<section id="certifications">
+  <h3>Certifications</h3>
+  <ul>
+    <li>NPTEL Certification in Operating Systems</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h3>Contact</h3>
+  <p>Email: sreevatsav.ch@gmail.com</p>
+  <p>Phone: 7396692206</p>
+</section>
+
+<footer>
+  © 2026 Sree Vatsav Reddy
+</footer>
+
+</body>
+</html>
